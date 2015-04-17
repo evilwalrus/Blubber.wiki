@@ -22,6 +22,6 @@ $app->deprecateVersion(['v1']);
 
 Now when the client requests the route after this change, they will be greeted with a few upgrade headers or they will be forwarded with a 301 redirect to the newest version (v2).  This all depends on the configuration option `redirect_old_versions`.
 
-After a given period of time to allow all clients to upgrade, you can go back to your code for the route and simple remove "v1" versions from the list of allowable versions in `->version(...)`.  If after this time period the client is still using the "v1" version, they will be met with a 403 Forbidden error.
+After a given period of time to allow all clients to upgrade, you can go back to your code for the route and simply remove "v1" from the list of allowable versions in `version(...)`.  If after this time period the client is still using the "v1" version, they will be met with a 403 Forbidden error.
 
-**Note**: Not using `version()` on a route will simple allow it to be accessible on all versions defined at initialization.
+**Note**: Not using `version()` on a route will simply allow it to be accessible on all versions defined at initialization.
