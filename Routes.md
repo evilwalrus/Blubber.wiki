@@ -23,7 +23,8 @@ We want an endpoint at `/v1/user` with a required param of `username` and an opt
 ```php
 $app = new \Blubber\App(['v1'], $options);
 
-$app->route('/user/!username/*action', function() {
+// endpoint now available like /v1/user/your_name(/delete)
+$app->route('/user/!username/*action', function() use ($app) {
 });
 
 $app->process();
