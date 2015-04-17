@@ -17,7 +17,7 @@
 **Creating an API**
 
 * [[Setting Up]]
-* [[Deprecating Versions]]
+* [[Versioning your API]]
 * [[Routes]]
  * [[Methods]]
 * [[Hooks]]
