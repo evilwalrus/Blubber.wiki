@@ -19,6 +19,7 @@
 * [[Setting Up]]
 * [[Versioning your API]]
 * [[Routes]]
+ * [[Helpers]]
  * [[Methods]]
 * [[Hooks]]
 * [[HTTP Authorization]]
