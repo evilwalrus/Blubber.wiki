@@ -1,6 +1,5 @@
 **Notes**
 
-* [[Known TODOs]]
 * [[Reporting Bugs]]
 * [[Project Roadmap]]
 
