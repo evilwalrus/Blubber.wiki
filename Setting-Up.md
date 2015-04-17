@@ -2,7 +2,7 @@
 
 Creating an API shouldn't be a pain, and Blubber tries to alleviate some of that for you.  There are two different ways you can create your own API, either through direct OOP code, or through extending Blubber itself.
 
-`\Blubber\App' takes two arguments; `$versions`, which is the allowable versions in the request URI (i.e., /v1/foo), and `$options`, which is a key/value array of options defined at [[Available Options]]
+`\Blubber\App` takes two arguments; `$versions`, which is the allowable versions in the request URI (i.e., /v1/foo), and `$options`, which is a key/value array of options defined at [[Available Options]]
 
 ### Direct
 
