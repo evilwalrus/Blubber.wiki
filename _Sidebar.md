@@ -20,7 +20,7 @@
 * [[Versioning your API]]
 * [[Routes]]
  * [[Helpers]]
- * [[Methods]]
+ * [[HTTP Verbs]]
 * [[Hooks]]
 * [[HTTP Authorization]]
  * [[Basic]]
