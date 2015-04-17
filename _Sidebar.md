@@ -17,6 +17,7 @@
 **Creating an API**
 
 * [[Setting Up]]
+* [[Deprecating Versions]]
 * [[Routes]]
  * [[Methods]]
 * [[Hooks]]
@@ -27,7 +28,7 @@
  * [[Key-based]]
 * [[Rate Limiting]]
 * [[Error Reporting]]
-
+* [[Running the App]]
 **Reference**
 * [[Predefined Hooks]]
 * [[Route Patterns]]
