@@ -29,7 +29,9 @@
 * [[Rate Limiting]]
 * [[Error Reporting]]
 * [[Running the App]]
+
 **Reference**
+
 * [[Predefined Hooks]]
 * [[Route Patterns]]
 * [[Authorization Techniques]]
