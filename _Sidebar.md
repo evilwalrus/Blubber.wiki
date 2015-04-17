@@ -17,8 +17,13 @@
 
 * [[Setting Up]]
 * [[Routes]]
+ * [[Methods]]
 * [[Hooks]]
 * [[HTTP Authorization]]
+ * [[Basic]]
+ * [[HMAC]]
+ * [[OAuth2]]
+ * [[Key-based]]
 * [[Rate Limiting]]
 * [[Error Reporting]]
 
