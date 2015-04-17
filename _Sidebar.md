@@ -2,6 +2,7 @@
 
 * [[Reporting Bugs]]
 * [[Project Roadmap]]
+* [[About Blubber]]
 
 **Installation**
 
