@@ -26,4 +26,6 @@ class MyAPI extends \Blubber\App
 
     ...
 }
+
+$app = new MyApi($versions, $options);
 ```
