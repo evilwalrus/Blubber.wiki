@@ -4,7 +4,7 @@ At Blubber's core is a built-in versioning system, meaning it's easy for you to 
 
 ### Example
 
-You already have an API create at version 1 (v1).  You're planning on introducing version 2 (v2), but you know that there may be some negative side-effects for users of the "v1" version.  The easiest way to alleviate this is to gracefully deprecate the older versions without affecting the usablility to the client.
+You already have an API created at version 1 (v1).  You're planning on introducing version 2 (v2), but you know that there may be some negative side-effects for users of the "v1" version.  The easiest way to alleviate this is to gracefully deprecate the older versions without affecting the usablility to the client.
 
 Within your routes, you can define which versions the specified route is valid on.
 
