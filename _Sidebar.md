@@ -12,6 +12,7 @@
 
 * [[Available Options]]
 * [[Initialization Options]]
+* [[Error Handling]]
 * [[Available Methods (By Class)]]
 
 **Creating an API**
