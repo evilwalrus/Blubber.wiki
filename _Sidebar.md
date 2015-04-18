@@ -34,5 +34,6 @@
 **Reference**
 
 * [[Predefined Hooks]]
+ * [[Predefined Cache Hooks]]
 * [[Route Patterns]]
 * [[Authorization Techniques]]
