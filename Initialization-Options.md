@@ -24,7 +24,7 @@ You can also grab the current instance of Blubber, rather than currying:
 $app = new \Blubber\App(...);
 
 $app->route('/foo', function() {
-    $app = \Blubber::getInstance();
+    $app = \Blubber\App::getInstance();
     $app->get(function($request, $response, $params) {
         ...
     });
